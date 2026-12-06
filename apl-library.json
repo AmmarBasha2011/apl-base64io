@@ -1,0 +1,20 @@
+{
+  "name": "base64io",
+  "package": "base64io",
+  "version": "1.0.0",
+  "title": "مكتبة base64io — مكتبة base64io للغة APL للغة APL",
+  "description": "مكتبة base64io للغة APL. كلمات عربية للغة APL تلف حزمة base64io.",
+  "entry": "base64io_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "base64io"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "base64io"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-base64io"
+}
