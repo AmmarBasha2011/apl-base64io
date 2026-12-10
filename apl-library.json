@@ -3,7 +3,7 @@
  "package": "base64io",
  "version": "1.0.0",
  "title": "مكتبة base64io للغة APL",
- "description": "مكتبة base64io للغة APL. كلمات عربية للغة APL تلف حزمة base64io.",
+ "description": "بث ترميز base64 وفكّه أثناء القراءة بأسماء عربية: القراءة والإغلاق على التدفقات.",
  "entry": "base64io_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
